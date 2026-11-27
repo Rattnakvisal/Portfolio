@@ -55,9 +55,9 @@ export default function ProjectPreviewModal({ project, onClose }) {
                     <h2 id="case-study-title">{project.title}</h2>
                     <p className="case-study-summary">{project.description}</p>
                 </header>
-                <figure className="case-study-image">
+                <figure className={`case-study-image ${project.imageLayout === 'mobile' ? 'case-study-image-mobile' : ''}`}>
                     <img src={project.image} alt={`${project.title} interface showcase`} decoding="async" />
-                    <figcaption>Interface showcase / {project.title}</figcaption>
+                    <figcaption>{project.imageCaption || `Interface showcase / ${project.title}`}</figcaption>
                 </figure>
                 <dl className="case-study-facts">
                     <div><dt>Context</dt><dd>{caseStudy.context}</dd></div>

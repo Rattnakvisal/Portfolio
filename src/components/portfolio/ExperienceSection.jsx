@@ -15,6 +15,11 @@ export default function ExperienceSection({ visibleElements }) {
                             <h3>{experience.role}</h3>
                             <p className="experience-org">{experience.organization}</p>
                             <p>{experience.description}</p>
+                            {index === 0 && (
+                                <ul className="experience-highlights">
+                                    {experience.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+                                </ul>
+                            )}
                         </div>
                         <div className="tag-list dark">
                             {experience.stack.map((item) => <span key={item}>{item}</span>)}

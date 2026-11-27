@@ -83,14 +83,14 @@ export default function HeroSection({ isLoaded, onViewProjects }) {
             </div>
             <div className="hero-inner">
                 <div className="hero-copy">
-                    <p className="hero-kicker hero-enter" style={{ '--enter-delay': '160ms' }}><span /> Software developer &amp; creative thinker</p>
+                    <p className="hero-kicker hero-enter" style={{ '--enter-delay': '160ms' }}><span /> Junior Full-Stack Developer</p>
                     <h1 id="hero-heading">
                         <span className="hero-title-line"><span style={{ '--line-delay': '200ms' }}>Turning ideas</span></span>{' '}
                         <span className="hero-title-line"><span style={{ '--line-delay': '320ms' }}>into digital</span></span>{' '}
                         <span className="hero-title-line hero-title-serif"><em style={{ '--line-delay': '440ms' }}>experiences.</em></span>
                     </h1>
                     <p className="hero-intro hero-enter" style={{ '--enter-delay': '580ms' }}>
-                        Hi, I’m <strong>Chun Rattnakvisal.</strong> I bring thoughtful interfaces and reliable systems together — from the first interaction to the database.
+                        Hi, I’m <strong>Chun Rattnakvisal.</strong> A fourth-year Business Information Technology student with internship and project experience in ASP.NET Core MVC, Laravel, JavaScript, and SQL databases. I’m seeking a junior full-stack developer role.
                     </p>
                     <div className="hero-actions hero-enter" style={{ '--enter-delay': '680ms' }}>
                         <button className="button button-primary" onClick={onViewProjects}>

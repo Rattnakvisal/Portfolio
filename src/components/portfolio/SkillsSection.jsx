@@ -1,4 +1,4 @@
-import { skills } from '../../data/portfolioData';
+import { languages, skills } from '../../data/portfolioData';
 
 export default function SkillsSection({ visibleElements }) {
     return (
@@ -20,6 +20,14 @@ export default function SkillsSection({ visibleElements }) {
                         </article>
                     );
                 })}
+            </div>
+            <div className={`language-panel reveal ${visibleElements.has('languages') ? 'visible' : ''}`} data-animate-id="languages" aria-labelledby="languages-heading">
+                <h3 id="languages-heading">Languages</h3>
+                <dl>
+                    {languages.map((language) => (
+                        <div key={language.name}><dt>{language.name}</dt><dd>{language.level}</dd></div>
+                    ))}
+                </dl>
             </div>
         </section>
     );

@@ -20,8 +20,14 @@ import library from '../assets/Library.png';
 import resumePdf from '../assets/Mr. Chun Rattnakvisal.pdf';
 import aubCertificatePdf from '../assets/AUB-Certificte_C0000224.pdf';
 import school from '../assets/schooli_portfolio_showcase.png';
+import workmind from '../assets/workmind-android.png';
 
 export { profile, resumePdf };
+
+export const languages = [
+    { name: 'Khmer', level: 'Native' },
+    { name: 'English', level: 'Intermediate' },
+];
 
 export const navigationItems = [
     {
@@ -189,6 +195,29 @@ export const cardTechIcons = [
 
 export const projects = [
     {
+        title: 'WorkMind - Task Manager',
+        type: 'Web & Android application',
+        description:
+            'A task manager for web and Android with priorities, subtasks, a calendar, progress tracking, and Gemini AI assistance on the web.',
+        tech: ['Laravel', 'Blade', 'Tailwind CSS', 'SQLite', 'Flutter', 'Laravel Sanctum', 'Gemini AI'],
+        link: 'https://github.com/Rattnakvisal/Task-Manager',
+        image: workmind,
+        imageLayout: 'mobile',
+        imageCaption: 'Android home interface preview with sample tasks',
+        color: '#2878e5',
+        caseStudy: {
+            context: 'Personal project · Web & Android',
+            focus: 'Task planning & progress tracking',
+            overview: 'Developed a Laravel web application and Flutter Android client for organizing daily work, connected through Sanctum-secured REST APIs with secure mobile token storage.',
+            features: [
+                { title: 'Task management', description: 'Create, edit, complete, and delete tasks with priorities and subtasks.' },
+                { title: 'Calendar & progress', description: 'Plan scheduled work and track task completion across web and Android interfaces.' },
+                { title: 'Authenticated mobile API', description: 'Connect the Flutter app to Laravel through Sanctum-secured REST APIs and secure token storage.' },
+                { title: 'AI assistance on the web', description: 'Use Gemini-backed chat and task breakdown to turn larger tasks into actionable checklists.' },
+            ],
+        },
+    },
+    {
         title: 'E-Commerce Shoes Platform',
         type: 'Full-stack commerce',
         description:
@@ -213,30 +242,31 @@ export const projects = [
         title: 'School Management System',
         type: 'Education platform',
         description:
-            'CRUD web app for managing students with validation, search/filter, and clean MVC structure using Laravel.',
+            'A Laravel school platform with role-based dashboards for attendance, assignments, grades, student payment tracking, and PDF/Excel reports.',
         tech: [
             'Laravel',
             'PHP',
             'MySQL',
-            'Bootstrap',
+            'Blade',
             'Tailwind CSS',
             'JavaScript',
             'SQL Design',
             'Docker',
-            'Telegram-OTP',
+            'Google OAuth',
+            'Telegram OTP',
         ],
         link: 'https://github.com/Rattnakvisal/School-Management-System',
         image: school,
         color: '#2878e5',
         caseStudy: {
             context: 'Education platform',
-            focus: 'Student records & administration',
-            overview: 'A Laravel application for organizing student records, with validation and search tools that support everyday administrative tasks.',
+            focus: 'Academic workflows & administration',
+            overview: 'Built role-based workspaces for school operations, bringing attendance, assignments, grades, payment tracking, and reporting into a Laravel application.',
             features: [
-                { title: 'Student records', description: 'Create, view, update, and delete student information.' },
-                { title: 'Search & filtering', description: 'Find relevant records without manually scanning the full list.' },
-                { title: 'Input validation', description: 'Check submitted student information before saving changes.' },
-                { title: 'MVC structure', description: 'Organize application behavior across models, views, and controllers.' },
+                { title: 'Role-based dashboards', description: 'Provide dedicated workspaces for administrators, staff, teachers, and students.' },
+                { title: 'Academic management', description: 'Manage attendance, assignments, and grades alongside student records.' },
+                { title: 'Authentication', description: 'Support Google OAuth and Telegram OTP alongside role-based access control.' },
+                { title: 'Payments & reports', description: 'Track student payments and export reports as PDF or Excel files.' },
             ],
         },
     },
@@ -245,19 +275,19 @@ export const projects = [
         type: 'Internship project',
         description:
             'Built during my internship at ACLEDA University of Business to manage books, authors, borrowing and returns, fines, and reservations.',
-        tech: ['ASP.NET', 'C#', 'Microsoft SQL Server', 'jQuery', 'SQL Design'],
+        tech: ['ASP.NET Core MVC', 'C#', 'Entity Framework Core', 'Microsoft SQL Server', 'JavaScript', 'jQuery'],
         link: 'https://github.com/Rattnakvisal/Library-Management-System',
         image: library,
         color: '#7957d5',
         caseStudy: {
             context: 'Internship · ACLEDA University of Business',
             focus: 'Library operations',
-            overview: 'Built during my software development internship at ACLEDA University of Business, this system brings book records and lending workflows into a database-driven application.',
+            overview: 'Contributed to a Library Management System during my internship at ACLEDA University of Business, using ASP.NET Core MVC, Entity Framework Core, and Microsoft SQL Server.',
             features: [
                 { title: 'Books & authors', description: 'Organize the catalog and its author information.' },
                 { title: 'Borrowing & returns', description: 'Manage the lending and return of library books.' },
                 { title: 'Fines & reservations', description: 'Support fine management and book reservations.' },
-                { title: 'Responsive interfaces', description: 'Present library workflows through ASP.NET Core MVC interfaces with JavaScript and jQuery interactions.' },
+                { title: 'Reporting & access control', description: 'Contributed to reporting features and role-based access, alongside responsive JavaScript interfaces.' },
             ],
         },
     },
@@ -288,7 +318,7 @@ export const education = [
     {
         school: 'Chea Sim Kompong Thmar High School',
         period: '2022 - 2023',
-        highlights: ['Bacll, 2023'],
+        highlights: ['High School Diploma · 2023'],
         certificate: {
             label: 'Verify 2023 Bacll',
             file: 'https://verify.gov.kh/verify/2a7592311b07f345ab9924e9ce26f323daba484b0c1464471a4757b4e5d35d07?key=71eebab40aace0f0c0bebd50e8bf6fcb1d5fed709567c191a9e008f0bc616d21',
@@ -306,7 +336,7 @@ export const education = [
     {
         school: 'ACLEDA University of Business',
         period: '2023 - Present',
-        highlights: ['Bachelor of Business Information Technology'],
+        highlights: ['Bachelor of Business Information Technology', 'Fourth-year student'],
         certificate: {
             label: 'View AUB Certificate',
             file: aubCertificatePdf,
@@ -318,18 +348,15 @@ export const experiences = [
     {
         role: 'Software Developer Intern',
         organization: 'ACLEDA University of Business',
-        period: '2025 - 2026',
+        period: 'Jun 2025 - Mar 2026',
         description:
-            'Built a responsive, database-driven Library Management System during a software development internship.',
+            'Developed web application features using ASP.NET Core MVC and Microsoft SQL Server, contributing to the university’s Library Management System.',
         highlights: [
-            'Developed the Library Management System for books, members, borrowing, returns, fines, and reservations.',
-            'Developed ASP.NET Core MVC interfaces with clean data flows and responsive layouts.',
-            'Built interactive frontend features using JavaScript and jQuery.',
-            'Used Git and GitHub for version control and team collaboration.',
-            'Improved UI/UX details for better usability across key screens.',
-            'Integrated Microsoft SQL Server for backend data management.',
+            'Contributed to catalog, reservations, borrowing, returns, overdue fines, reporting, and role-based access.',
+            'Built responsive pages and interactive features using JavaScript.',
+            'Collaborated through Git and GitHub; helped debug, test, and improve the user interface.',
         ],
-        stack: ['ASP.NET Core MVC', 'JavaScript', 'jQuery', 'SQL Server', 'GitHub'],
+        stack: ['ASP.NET Core MVC', 'Entity Framework Core', 'JavaScript', 'SQL Server', 'GitHub'],
     },
     {
         role: 'Backend & Database Developer',
@@ -362,7 +389,7 @@ export const experiences = [
 export const skills = [
     {
         category: 'Frontend Development',
-        items: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'React.js', 'Flutter', 'Tailwind CSS', 'Bootstrap'],
+        items: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'React.js', 'Tailwind CSS', 'Bootstrap'],
         icon: Palette,
     },
     {
@@ -381,10 +408,13 @@ export const skills = [
         icon: Code2,
     },
     {
-        category: 'Database Management',
+        category: 'Databases & ORM',
         items: [
             'MySQL',
+            'PostgreSQL',
             'Microsoft SQL Server',
+            'Entity Framework Core',
+            'SQLite',
             'Oracle Database',
             'PDO (PHP Data Objects)',
             'Database Design',
@@ -392,6 +422,16 @@ export const skills = [
             'Stored Procedures',
         ],
         icon: Database,
+    },
+    {
+        category: 'APIs & Authentication',
+        items: ['RESTful APIs', 'JSON', 'Laravel Sanctum', 'Google OAuth', 'Telegram OTP', 'Role-based Access Control'],
+        icon: Code2,
+    },
+    {
+        category: 'Mobile Development',
+        items: ['Flutter (Android)', 'REST API Integration', 'Secure Token Storage', 'Responsive Interfaces'],
+        icon: Palette,
     },
     {
         category: 'Tools & DevOps',

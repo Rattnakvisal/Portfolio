@@ -1,6 +1,6 @@
-import { ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowUpRight, Github, Linkedin, Mail, Phone } from 'lucide-react';
 
-const email = 'rattnakvisalchun@gmail.com';
+const email = 'chunrattnakvisal2005@gmail.com';
 
 export default function ContactSection({ visibleElements }) {
     return (
@@ -9,6 +9,10 @@ export default function ContactSection({ visibleElements }) {
                 <p className="contact-kicker">Have a project or opportunity?</p>
                 <h2>Let’s make<br /><em>something great.</em></h2>
                 <a className="contact-email" href={`mailto:${email}`}>{email}<ArrowUpRight /></a>
+                <div className="contact-details">
+                    <a href="tel:+85578841050"><Phone size={18} aria-hidden="true" /> +855 78 841 050</a>
+                    <p>Seeking a junior full-stack developer role · Phnom Penh, Cambodia</p>
+                </div>
                 <div className="contact-bottom">
                     <p>© {new Date().getFullYear()} Chun Rattnakvisal</p>
                     <p>Designed &amp; built with care in Phnom Penh.</p>
