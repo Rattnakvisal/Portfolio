@@ -11,12 +11,15 @@ node_modules
 dist
 dist-ssr
 *.local
+/tmp/
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+desktop.ini
+.folder-icons-main.ico
 *.suo
 *.ntvs*
 *.njsproj

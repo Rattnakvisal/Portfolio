@@ -13,14 +13,14 @@ import {
     SiTailwindcss,
     SiTypescript,
 } from 'react-icons/si';
-import profile from '../assets/visal.png';
-import coffeeShop from '../assets/Purr’s Coffee Management Showcase.png';
-import ecommerceShoes from '../assets/E-commerce-shoes.png';
-import library from '../assets/Library.png';
+import profile from '../assets/chun-rattnakvisal-portrait.png';
+import coffeeShop from '../assets/purrs-coffee-management.png';
+import ecommerceShoes from '../assets/ecommerce-shoes.png';
+import library from '../assets/library-management-system.png';
 import resumePdf from '../assets/Mr. Chun Rattnakvisal.pdf';
 import aubCertificatePdf from '../assets/AUB-Certificte_C0000224.pdf';
-import school from '../assets/schooli_portfolio_showcase.png';
-import workmind from '../assets/workmind-android.png';
+import school from '../assets/school-management-system.png';
+import workmind from '../assets/workmind-android-home.png';
 
 export { profile, resumePdf };
 

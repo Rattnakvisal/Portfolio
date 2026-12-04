@@ -11,29 +11,7 @@
 
 <body>
     <div id="root"></div>
-    <script>
-        const isLocalDev =
-            window.location.hostname === 'localhost' ||
-            window.location.hostname === '127.0.0.1' ||
-            window.location.hostname.endsWith('.local');
-
-        const iconLink = document.querySelector('link[rel="icon"]');
-        const script = document.createElement('script');
-        script.type = 'module';
-
-        if (isLocalDev) {
-            script.src = '/src/main.jsx';
-        } else {
-            const stylesheet = document.createElement('link');
-            stylesheet.rel = 'stylesheet';
-            stylesheet.href = '/assets/app.css';
-            document.head.appendChild(stylesheet);
-
-            script.src = '/assets/app.js';
-        }
-
-        document.body.appendChild(script);
-    </script>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>
