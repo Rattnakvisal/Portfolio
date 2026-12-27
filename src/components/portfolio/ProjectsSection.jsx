@@ -16,9 +16,16 @@ function ProjectEntry({ index, project, onPreview }) {
                 <div className="project-entry-heading">
                     <span className="project-entry-type">{project.type}</span>
                     <h3 id={`project-title-${index}`}>
-                        <button type="button" className="project-preview-trigger" onClick={() => onPreview(project)} aria-haspopup="dialog" aria-label={`View project details: ${project.title}`}>
-                            {project.title}
-                        </button>
+                        {/* The trigger covers the entire card. Keep the preview accessible separately for store listings. */}
+                        {project.gumroadUrl ? (
+                            <a className="project-preview-trigger" href={project.gumroadUrl} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} on Gumroad (opens in a new tab)`}>
+                                {project.title}
+                            </a>
+                        ) : (
+                            <button type="button" className="project-preview-trigger" onClick={() => onPreview(project)} aria-haspopup="dialog" aria-label={`View project details: ${project.title}`}>
+                                {project.title}
+                            </button>
+                        )}
                     </h3>
                 </div>
                 <div className="project-entry-details">
@@ -29,8 +36,12 @@ function ProjectEntry({ index, project, onPreview }) {
                 </div>
                 <div className="project-entry-action">
                     <span className="project-entry-arrow" aria-hidden="true"><ArrowUpRight size={25} /></span>
-                    <span className="project-action-label" aria-hidden="true">Details</span>
-                    <a className="project-source-link" href={project.link} target="_blank" rel="noreferrer" aria-label={`${project.title} source code on GitHub (opens in a new tab)`}>GitHub <ArrowUpRight size={12} aria-hidden="true" /></a>
+                    <span className="project-action-label" aria-hidden="true">{project.gumroadUrl ? 'Gumroad' : 'Details'}</span>
+                    {project.gumroadUrl ? (
+                        <button className="project-source-link" type="button" aria-haspopup="dialog" aria-label={`View project details: ${project.title}`} onClick={() => onPreview(project)}>Details</button>
+                    ) : (
+                        <a className="project-source-link" href={project.link} target="_blank" rel="noreferrer" aria-label={`${project.title} source code on GitHub (opens in a new tab)`}>GitHub <ArrowUpRight size={12} aria-hidden="true" /></a>
+                    )}
                 </div>
             </article>
         </li>

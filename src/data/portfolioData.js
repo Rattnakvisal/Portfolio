@@ -256,6 +256,7 @@ export const projects = [
             'Telegram OTP',
         ],
         link: 'https://github.com/Rattnakvisal/School-Management-System',
+        gumroadUrl: 'https://chunrattnakvisal.gumroad.com/l/school-management-system',
         image: school,
         color: '#2878e5',
         caseStudy: {
