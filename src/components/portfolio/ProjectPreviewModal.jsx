@@ -1,8 +1,10 @@
 import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import { ArrowUpRight, Github, X } from 'lucide-react';
+import { ArrowUpRight, Github, ShoppingBag, X } from 'lucide-react';
 
 export default function ProjectPreviewModal({ project, onClose }) {
+    // Use the same storefront as the card for paid projects.
+    const SourceIcon = project.gumroadUrl ? ShoppingBag : Github;
     const dialogRef = useRef(null);
     const closeRef = useRef(null);
 
@@ -86,8 +88,10 @@ export default function ProjectPreviewModal({ project, onClose }) {
                     </div>
                 </section>
                 <footer className="case-study-footer">
-                    <a className="case-study-source" href={project.link} target="_blank" rel="noreferrer">
-                        <Github size={18} aria-hidden="true" /> View source code <ArrowUpRight size={18} aria-hidden="true" />
+                    <a className="case-study-source" href={project.gumroadUrl ?? project.link} target="_blank" rel="noopener noreferrer">
+                        <SourceIcon size={18} aria-hidden="true" />
+                        {project.gumroadUrl ? 'Get source code on Gumroad' : 'View source code'}
+                        <ArrowUpRight size={18} aria-hidden="true" />
                         <span className="project-link-note"> (opens in a new tab)</span>
                     </a>
                     <button type="button" className="case-study-back" onClick={onClose}>Back to projects</button>
