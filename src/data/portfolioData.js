@@ -348,7 +348,7 @@ export const experiences = [
     {
         role: 'Software Developer Intern',
         organization: 'ACLEDA University of Business',
-        period: 'Jun 2025 - Mar 2026',
+        period: 'Jun 2025 - Apr 2026',
         description:
             'Developed web application features using ASP.NET Core MVC and Microsoft SQL Server, contributing to the university’s Library Management System.',
         highlights: [

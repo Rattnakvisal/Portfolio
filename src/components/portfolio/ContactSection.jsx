@@ -11,7 +11,7 @@ export default function ContactSection({ visibleElements }) {
                 <a className="contact-email" href={`mailto:${email}`}>{email}<ArrowUpRight /></a>
                 <div className="contact-details">
                     <a href="tel:+85578841050"><Phone size={18} aria-hidden="true" /> +855 78 841 050</a>
-                    <p>Seeking a junior full-stack developer role · Phnom Penh, Cambodia</p>
+                    <p>Seeking a full-stack developer role · Phnom Penh, Cambodia</p>
                 </div>
                 <div className="contact-bottom">
                     <p>© {new Date().getFullYear()} Chun Rattnakvisal</p>
